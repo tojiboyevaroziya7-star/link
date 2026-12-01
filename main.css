@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    color: #222222;
+}
+.container{
+    max-width: 1140px;
+    margin:  auto;
+    padding:  20px;
+    display: flex;
+    justify-content: space-between;
+    justify-content: flex-end; 
+    gap: 30px;
+}
+.hero{
+    padding: 10px;
+    font-size: 13px;
+    color: #333333;
+}
+.navbar{
+    background-color: #E87D0E;
+    padding: 18px;
+}
+.container{
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    max-width: 1140px;
+    margin:  auto;
+    padding:  20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: 200;
+    text-decoration: none;
+}
+.nav-link{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav-link a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+.hero_btn{
+    color: #E87D0E;
+    background-color: #fff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 200;
+}
+.header{
+    text-align: center;
+    padding: 60px  40px ;
+}
+.hero_title{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.header_logo{
+    color: #777777;
+    font-size: 15px;
+}
+.ranoge_text{
+     background-color: white;
+    color: #E87D0E;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.status{
+    padding: 20px 20px 70px 20px;
+}
+.status_box{
+    max-width: 1100px;
+    margin: auto;
+    background-color: white;
+    box-shadow:  10px 30px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.status_link{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.ctatus_btn{
+    width: 55px;
+    height: 55px;
+    background-color: #FFECEC;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+.hero_container{
+    font-size: 24px;
+}
+.status_btn{
+    color: #555555;
+}
+.box_contet{
+    width: 2px;
+    height: 80px;
+    background-color: #EEEEEE;
+}
+.container_link{
+    padding: 20px 20px 90px 20px;
+}
+.icon-box{
+    max-width: 1100px;
+    margin:  auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
